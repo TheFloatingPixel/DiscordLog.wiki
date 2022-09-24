@@ -37,6 +37,6 @@ Now run `/discordlog reload-config` and `/discordlog test-webhooks`. If everythi
 
 ![obraz](https://user-images.githubusercontent.com/110129491/192120751-d9771c73-2700-4ca2-bec0-8e4de5c28c14.png)
 
-### Conclusion
+## Conclusion
 
 Hooray! You just set up DiscordLog! You can further customize it by following the instructions here.
