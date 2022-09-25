@@ -2,7 +2,7 @@ This page shows the setup process for DiscordLog.
 
 ## Plugin Setup
 
-Download the latest release from [here](https://github.com/TheFloatingPixel/DiscordLog/tags), and copy the .jar file into the plugins folder.
+Download the latest release from [here](https://github.com/TheFloatingPixel/DiscordLog/releases), and copy the .jar file into the plugins folder.
    
 Run the server to create the configuration file. Try running the command `/discordlog info`. 
 You should see a message similar to this
