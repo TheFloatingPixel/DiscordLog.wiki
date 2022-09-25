@@ -2,6 +2,9 @@
   * [Setup](https://github.com/TheFloatingPixel/DiscordLog/wiki/Setup)
     * [Plugin setup](https://github.com/TheFloatingPixel/DiscordLog/wiki/Setup#plugin-setup)
     * [Discord webhook setup](https://github.com/TheFloatingPixel/DiscordLog/wiki/Setup#discord-webhook-setup)
+  * [Customization](https://github.com/TheFloatingPixel/DiscordLog/wiki/Customization)
+    * [Customizing logged events](https://github.com/TheFloatingPixel/DiscordLog/wiki/Customization#customizing-logged-events)
+    * [Customizing log messages](https://github.com/TheFloatingPixel/DiscordLog/wiki/Customization#customizing-log-messages)
   * [Configuration File](https://github.com/TheFloatingPixel/DiscordLog/wiki/Configuration-File)
   * <details> 
       <summary>OUTDATED PAGES</summary>
