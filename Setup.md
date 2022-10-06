@@ -39,4 +39,4 @@ Now run `/discordlog reload-config` and `/discordlog test-webhooks`. If everythi
 
 ## Conclusion
 
-Hooray! You just set up DiscordLog! You can further customize it by following the instructions here.
+Hooray! You just set up DiscordLog! You can further customize it by following the instructions [here](https://github.com/TheFloatingPixel/DiscordLog/wiki/Customization).
